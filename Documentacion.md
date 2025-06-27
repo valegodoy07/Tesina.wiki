@@ -12,3 +12,5 @@ La carta digital permitirá visualizar, cargar y actualizar información referid
 Esta propuesta surgió como un desafío planteado a nuestro grupo, con la intención de aplicar nuestros conocimientos en una solución para el cliente.
 Como gesto de agradecimiento y en reconocimiento al trabajo realizado, el dueño del establecimiento se comprometió a ofrecer el espacio del restobar para la realización de reuniones vinculadas a la comunidad educativa de PRoA. Esto incluye encuentros de directivos, familias y estudiantes, especialmente en casos donde no sea posible utilizar las instalaciones escolares
 
+Link a carpèta de drive
+https://drive.google.com/drive/folders/10C6E2v_1bd6HfV9iCSNGT_7ETtqjwQRn?usp=sharing
