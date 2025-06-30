@@ -7,3 +7,5 @@ Revisión de requerimientos:
  – El cliente debe poder escanear un código QR en la mesa para acceder al menú digital.
 
  – Posibilidad de marcar productos destacados o en promoción.
+
+[Doc-Testing](https://docs.google.com/document/d/1mneh5r5TbwqAtpGGmyNGVBhKY7jdEAbiuWbCU49qZEs/edit?usp=sharing)
