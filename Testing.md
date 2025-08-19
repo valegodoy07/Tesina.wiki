@@ -9,3 +9,6 @@ Revisión de requerimientos:
  – Posibilidad de marcar productos destacados o en promoción.
 
 [Doc-Testing](https://docs.google.com/document/d/1mneh5r5TbwqAtpGGmyNGVBhKY7jdEAbiuWbCU49qZEs/edit?usp=sharing)
+
+## Caso de prueba
+https://docs.google.com/spreadsheets/d/1J_2jOcm42RB6h405YBky0S6LfX8Puc1G3GpTFHSlHn4/edit?usp=sharing
